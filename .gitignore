@@ -1,0 +1,9 @@
+# Keep your own data and run logs out of the repository.
+*.csv
+*.xlsx
+*.xlsm
+import_log_*.json
+*.json.tmp
+*.pem
+__pycache__/
+.venv/
